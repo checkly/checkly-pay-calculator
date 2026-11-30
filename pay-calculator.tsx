@@ -76,9 +76,9 @@ const salaries = [
   { role: "SDR", seniority: "Junior", salary: "36750" },
   { role: "SDR", seniority: "Intermediate", salary: "49000" },
   { role: "SDR", seniority: "Senior", salary: "61250" },
-  { role: "Account Executive", seniority: "Junior", salary: "65290.74" },
-  { role: "Account Executive", seniority: "Intermediate", salary: "87054.33" },
-  { role: "Account Executive", seniority: "Senior", salary: "108817.91" },
+  { role: "Account Executive", seniority: "Junior", salary: "65894.33" },
+  { role: "Account Executive", seniority: "Intermediate", salary: "87859.10" },
+  { role: "Account Executive", seniority: "Senior", salary: "109823.88" },
   { role: "Customer Solutions", seniority: "Junior", salary: "63293" },
   { role: "Customer Solutions", seniority: "Intermediate", salary: "84391" },
   { role: "Customer Solutions", seniority: "Senior", salary: "105489" },
@@ -155,8 +155,8 @@ export default function PayCalculator() {
 
       setSalaryEURMin(Math.trunc(salaryInEURMin).toLocaleString())
       setSalaryEURMax(Math.trunc(salaryInEURMax).toLocaleString())
-      setSalaryUSDMin(Math.trunc(salaryInEURMin * 1.148708).toLocaleString())
-      setSalaryUSDMax(Math.trunc(salaryInEURMax * 1.148708).toLocaleString())
+      setSalaryUSDMin(Math.trunc(salaryInEURMin * 1.138186).toLocaleString())
+      setSalaryUSDMax(Math.trunc(salaryInEURMax * 1.138186).toLocaleString())
     }
   }
 
